@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <rect x="8" y="8" width="240" height="240" rx="54" fill="#121419"/>
+  <rect x="10" y="10" width="236" height="236" rx="52" fill="none" stroke="#2D323E" stroke-width="3"/>
+
+  <!-- Precision optical viewfinder brackets -->
+  <g fill="none" stroke="#ECEEF2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 96 L56 64 Q56 56 64 56 L96 56"/>
+    <path d="M160 56 L192 56 Q200 56 200 64 L200 96"/>
+    <path d="M200 160 L200 192 Q200 200 192 200 L160 200"/>
+    <path d="M96 200 L64 200 Q56 200 56 192 L56 160"/>
+  </g>
+
+  <!-- Subtle lens ring -->
+  <circle cx="128" cy="128" r="46" fill="none" stroke="#E07A47" stroke-width="12"/>
+  <!-- Inner fovea focal point -->
+  <circle cx="128" cy="128" r="18" fill="#E07A47"/>
+  <!-- Crisp micro reticle glint -->
+  <circle cx="122" cy="122" r="5" fill="#FFF4EE" opacity="0.9"/>
+</svg>

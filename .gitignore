@@ -1,0 +1,21 @@
+# Rust build artifacts
+/target
+**/*.rs.bk
+*.pdb
+
+# Release packaging outputs
+/dist
+/*.zip
+
+# Temporary / local test fixtures
+/.tmp
+/test_fixtures_local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/

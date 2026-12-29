@@ -1,0 +1,64 @@
+[package]
+name = "fovea"
+version = "1.0.0"
+edition = "2024"
+authors = ["FidaaYl"]
+description = "A fast, lightweight, precision desktop image viewer built in Rust."
+license = "MIT"
+repository = "https://github.com/FidaaYl/fovea"
+readme = "README.md"
+keywords = ["image-viewer", "gui", "egui", "rust", "photography"]
+categories = ["multimedia::images", "gui"]
+
+[lib]
+name = "fovea"
+path = "src/lib.rs"
+
+[[bin]]
+name = "fovea"
+path = "src/main.rs"
+
+[dependencies]
+eframe = { version = "0.33", default-features = false, features = ["glow", "default_fonts", "wayland", "x11", "accesskit"] }
+image = { version = "0.25", default-features = false, features = [
+    "jpeg",
+    "png",
+    "webp",
+    "gif",
+    "bmp",
+    "tiff",
+    "ico",
+    "qoi",
+    "tga",
+    "hdr",
+    "pnm",
+    "dds",
+    "ff",
+    "rayon",
+] }
+resvg = "0.45"
+kamadak-exif = "0.6"
+crossbeam-channel = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+dirs = "6.0"
+chrono = { version = "0.4", features = ["serde"] }
+rfd = "0.15"
+arboard = "3.4"
+trash = "5.2"
+log = "0.4"
+env_logger = { version = "0.11", default-features = false, features = ["auto-color", "humantime"] }
+rayon = "1.10"
+
+[target.'cfg(not(any(target_os = "windows", target_os = "macos")))'.dependencies]
+open = "5.3"
+
+[dev-dependencies]
+tempfile = "3.14"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
